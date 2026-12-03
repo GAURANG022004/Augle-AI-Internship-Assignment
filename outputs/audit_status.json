@@ -1,0 +1,6 @@
+{
+  "status": "passed",
+  "provider": "gemini",
+  "model": "gemini-3.1-flash-lite",
+  "scenarios_passed": 2
+}

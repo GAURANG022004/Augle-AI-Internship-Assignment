@@ -1,0 +1,6 @@
+test_signature_ids_and_tool_result_survive_the_sdk_wire_round_trip (test_gemini_round_trip.GeminiRoundTripTest.test_signature_ids_and_tool_result_survive_the_sdk_wire_round_trip) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.459s
+
+OK

@@ -1,0 +1,22 @@
+{
+  "dataset": "real Wikimedia Commons images with Grounding DINO validation labels",
+  "run": "boardnet_colab_20261203_071212",
+  "epochs_completed": 20,
+  "best_epoch_metrics": {
+    "epoch": 18,
+    "lr": 8.685249288968787e-05,
+    "train_loss": 6.354755846659343,
+    "val_loss": 7.449467182159424,
+    "val_map50": 0.17641441307930528,
+    "train_hm": 2.4905118465423586,
+    "train_wh": 28.610515594482422,
+    "train_off": 0.5547498246033986,
+    "train_giou": 0.44844252268473306,
+    "train_grad_norm": 4.912177896499633,
+    "ap50_class0": 0.33848076183716325,
+    "ap50_class1": 0.36717689048005786,
+    "ap50_class2": 0.0,
+    "ap50_class3": 0.0,
+    "elapsed_s": 158.767333984375
+  }
+}

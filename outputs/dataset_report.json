@@ -1,0 +1,14 @@
+{
+  "images": 150,
+  "annotations": 328,
+  "images_with_annotations": 147,
+  "class_counts": {
+    "circuit board": 164,
+    "microchip": 105,
+    "capacitor": 41,
+    "connector": 18
+  },
+  "annotation_method": "Grounding DINO Tiny (bounding boxes)",
+  "coco_validation": "passed",
+  "manual_label_review": "not recorded"
+}

@@ -1,0 +1,32 @@
+# Credentials and local configuration
+.env
+.env.*
+!.env.example
+.aws/
+*.pem
+*.key
+credentials*.json
+service-account*.json
+
+# Environments and caches
+.venv/
+venv/
+.python/
+.uv-cache/
+.playwright/
+Microsoft/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+*.tmp
+*.bak
+
+# Local artifacts. Selected reviewer evidence is staged by exact path.
+*.zip
+*.pt
+/data/
+/runs/
+/outputs/
+/Claude Chat.txt
+/Augle_AI_AI Intern Assignment (Sept, 26).pdf

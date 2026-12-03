@@ -1,0 +1,32 @@
+loading annotations into memory...
+Done (t=0.00s)
+creating index...
+index created!
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796281939.968074    4598 cpu_feature_guard.cc:227] This TensorFlow binary is optimized to use available CPU instructions in performance-critical operations.
+To enable the following instructions: AVX2 AVX512F FMA, in other operations, rebuild TensorFlow with the appropriate compiler flags.
+WARNING: All log messages before absl::InitializeLog() is called are written to STDERR
+I0000 00:00:1796281944.053937    4598 cudart_stub.cc:31] Could not find cuda drivers on your machine, GPU will not be used.
+2026-12-03 07:12:24,379 INFO NumExpr defaulting to 2 threads.
+2026-12-03 07:12:25,923 INFO device=cuda params=6.08M train=120 val=30 classes=['circuit board', 'microchip', 'capacitor', 'connector']
+2026-12-03 07:12:36,949 INFO epoch 000 | lr 2.00e-04 | train 27.2748 | val 24.4552 | mAP50 0.0000  *best*
+2026-12-03 07:12:44,524 INFO epoch 001 | lr 8.00e-04 | train 24.0808 | val 19.8234 | mAP50 0.0000
+2026-12-03 07:12:52,907 INFO epoch 002 | lr 1.40e-03 | train 18.8463 | val 15.4028 | mAP50 0.0000
+2026-12-03 07:13:01,448 INFO epoch 003 | lr 2.00e-03 | train 15.3152 | val 12.6849 | mAP50 0.0000
+2026-12-03 07:13:09,042 INFO epoch 004 | lr 1.98e-03 | train 12.3811 | val 13.1177 | mAP50 0.0022  *best*
+2026-12-03 07:13:18,283 INFO epoch 005 | lr 1.93e-03 | train 10.4181 | val 29.9899 | mAP50 0.0049  *best*
+2026-12-03 07:13:26,617 INFO epoch 006 | lr 1.85e-03 | train 9.3175 | val 15.1262 | mAP50 0.0442  *best*
+2026-12-03 07:13:34,535 INFO epoch 007 | lr 1.74e-03 | train 8.4496 | val 16.8374 | mAP50 0.0113
+2026-12-03 07:13:42,998 INFO epoch 008 | lr 1.61e-03 | train 7.6596 | val 8.7403 | mAP50 0.0698  *best*
+2026-12-03 07:13:50,505 INFO epoch 009 | lr 1.45e-03 | train 6.9714 | val 10.4191 | mAP50 0.0350
+2026-12-03 07:13:59,512 INFO epoch 010 | lr 1.28e-03 | train 7.1207 | val 10.8201 | mAP50 0.0236
+2026-12-03 07:14:07,939 INFO epoch 011 | lr 1.10e-03 | train 6.8224 | val 8.1988 | mAP50 0.1033  *best*
+2026-12-03 07:14:15,370 INFO epoch 012 | lr 9.19e-04 | train 6.7230 | val 8.0284 | mAP50 0.0906
+2026-12-03 07:14:23,702 INFO epoch 013 | lr 7.39e-04 | train 6.3903 | val 7.6010 | mAP50 0.1337  *best*
+2026-12-03 07:14:31,444 INFO epoch 014 | lr 5.69e-04 | train 6.4999 | val 8.2401 | mAP50 0.0836
+2026-12-03 07:14:40,350 INFO epoch 015 | lr 4.13e-04 | train 6.3933 | val 7.7809 | mAP50 0.0895
+2026-12-03 07:14:48,858 INFO epoch 016 | lr 2.78e-04 | train 6.3633 | val 7.4991 | mAP50 0.1634  *best*
+2026-12-03 07:14:56,284 INFO epoch 017 | lr 1.68e-04 | train 6.4087 | val 7.6454 | mAP50 0.1027
+2026-12-03 07:15:04,748 INFO epoch 018 | lr 8.69e-05 | train 6.3548 | val 7.4495 | mAP50 0.1764  *best*
+2026-12-03 07:15:13,075 INFO epoch 019 | lr 3.69e-05 | train 6.2115 | val 7.4833 | mAP50 0.1538
+2026-12-03 07:15:13,077 INFO Done: {'best_epoch': 18, 'best_value': 0.17641441307930528, 'stopped_early': False, 'epochs_run': 20, 'checkpoint': 'runs/boardnet_colab_20261203_071212/best.pt'}

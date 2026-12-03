@@ -1,0 +1,21 @@
+{
+  "python": "3.13.16 (main, Oct  1 2026, 15:40:24) [GCC 13.3.0]",
+  "packages": {
+    "Pillow": "11.3.0",
+    "chromadb": "1.0.20",
+    "huggingface-hub": "0.36.2",
+    "numpy": "2.4.6",
+    "openai": "2.54.0",
+    "opencv-contrib-python": "4.14.0.94",
+    "opencv-python": "5.1.0.95",
+    "opencv-python-headless": "5.1.0.95",
+    "playwright": "1.49.1",
+    "pytest": "8.4.2",
+    "safetensors": "0.8.0",
+    "tensorboard": "2.21.0",
+    "tokenizers": "0.21.4",
+    "torch": "2.14.1+cu130",
+    "torchvision": "0.29.1+cu130",
+    "transformers": "4.51.3"
+  }
+}
