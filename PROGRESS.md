@@ -1,17 +1,21 @@
 # Augle AI submission checklist
 
-| Assignment item | Verified status |
-|---|---|
-| Playwright and complex image category | 150 unique high-resolution circuit-board images. File hashes checked against the Commons manifest. |
-| Foundation-model annotation | 328 Grounding DINO boxes in 147 images. Box-only run. |
-| COCO structure and validation | Archived validation passed. IDs, references, geometry, dimensions, and areas checked. |
-| OpenCV preprocessing and geometry | Custom COCO Dataset and shared affine handling. Vision suite reported 3 passed in 10.54s. |
-| Custom PyTorch training | BoardNet, custom loss, scheduler, early-stopping logic, 20 CUDA AMP epochs. Best held-out mAP50 0.1764. |
-| Experiment tracking | Scalar events verified at all 20 epochs. Sample image epochs 0, 5, 10, 15. Per-epoch sample-image requirement remains partial. |
-| RAG ingestion and retrieval | Existing COCO and training metrics indexed in ChromaDB. Retrieved records captured in both scenarios. |
-| Native tool execution and final demo | Gemini gemini-3.1-flash-lite passed 2/2 live scenarios. SDK regression log reports success. |
-| Required files and documentation | Four source modules, exact direct dependency pins, both notebooks, tests, README, and actual demo evidence. Full original runtime transitive lock unavailable. |
-| Private GitHub and reviewer access | Local reviewer files prepared. Publication and reviewer invitations await approval. |
+- [x] Recorded 150 unique high-resolution circuit-board images with Playwright.
+- [x] Generated 328 Grounding DINO boxes across 147 images and validated COCO. The run used box-only annotations.
+- [x] Recorded three passing vision-related tests.
+- [x] Trained BoardNet for 20 epochs on a Tesla T4. Best validation mAP50 was 0.1764 at epoch index 18, with training loss 6.3548 and validation loss 7.4495.
+- [x] Saved the split, metrics, best checkpoint, and TensorBoard events.
+- [x] Recorded two successful live Gemini scenarios and a passing native SDK regression in Colab.
+- [ ] Inspect the final transcript semantically. Compare each numerical claim with its Python tool result and each contextual claim with its cited retrieved chunk.
+- [ ] Verify the final staged links and check the staged text for credentials and unnecessary personal information.
+- [ ] Set the future Colab training invocation to log images every epoch. Preserve the original five-epoch sample cadence in the historical record.
+- [ ] Publish the approved private repository and grant the designated reviewer access to it and the original vision ZIP.
 
-No dataset generation, training, or live audit was repeated for finalization.
-See [README.md](README.md) for setup, sample outputs, and limitations.
+Direct dependency pins are available. The historical Colab runtime was not fully locked. Validation mAP50 measures agreement with automatically generated labels.
+
+### Remaining gaps before submission
+
+- Historical tracking is partial. The assignment asks for augmented images at each epoch checkpoint. The recorded run logged them every five epochs. train.py already defaults to every epoch, and the original notebook overrides it.
+- The final audit’s semantic grounding and repository hygiene remain pending independent review. The reported pass and runner checks establish the expected round-trip evidence if the archive matches. They do not establish that each answer accurately interprets its cited chunks. The local finalization script performed structural trace checks and a common credential-pattern scan; semantic review, link checks and a broader privacy review remain pending.
+- The historical Colab dependency set is not fully locked. Exact direct pins and the selected runtime version record are available.
+- Reviewer access remains pending. Include the access-controlled link to the full vision ZIP with the private repository URL.
